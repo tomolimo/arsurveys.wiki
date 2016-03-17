@@ -11,4 +11,4 @@ These values are used like following with the satisfaction survey result:
 
 [[images/arsurveys - general setup.png]]
 
-For example: on above screen copy if 'Satisfaction Survey Result' is less than or equal to 1 then a Notification will be sent to notification targets (see [[Use]]).
+For example: on above screen copy if 'Satisfaction Survey Result' is less than or equal to 2 then a Notification will be sent to notification targets (see [[Use]]).

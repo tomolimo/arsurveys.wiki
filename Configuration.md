@@ -9,3 +9,4 @@ These values are used like following with the satisfaction survey result:
 * if satisfaction survey result <= Negative Threshold then a corresponding 'Negative Survey Result' notification is sent.
 * if satisfaction survey result >= Positive Threshold then a corresponding 'Positive Survey Result' notification is sent.
 
+[[images/arsurveys - general setup.png]]

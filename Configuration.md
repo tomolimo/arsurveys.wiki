@@ -10,3 +10,5 @@ These values are used like following with the satisfaction survey result:
 * if satisfaction survey result >= Positive Threshold then a corresponding 'Positive Survey Result' notification is sent.
 
 [[images/arsurveys - general setup.png]]
+
+For example: on above screen copy if 'Satisfaction Survey Result' is less than or equal to 1 then a Notification will be sent to notification targets (see [[Use]]).

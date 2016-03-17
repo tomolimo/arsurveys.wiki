@@ -1,1 +1,18 @@
-empty
+## Manager Of Group Notification Target
+
+One use case of this plugin is to alert managers of teams when a negative satisfaction survey has been answered to by a requester, in order to find the root cause for this, and to improve the overall team performance and overall customer satisfaction.
+
+To do this, with this plugin it is very simple:
+
+* define a group in GLPi in which you set all the technicians you want to monitor. 
+
+[[images/arsurveys - group definition.png]]
+
+I set red boxes around the mandatory fields.
+
+* add users you want to monitor
+* add one (or several) manager(s) to this group (mandatory if you want them to be notified)
+* Add this group to 'Negative Survey Results' notification in the targets:
+
+[[images/arsurveys - negative notification with group.png]]
+

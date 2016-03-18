@@ -10,4 +10,6 @@ For each notification the default trigger threshold may be adjusted to the needs
 
 [[images/arsurveys - positive notification setting.png]]
 
+see [[Configuration]] for explanation about the 'Positive Survey Result' notifications are not sent when user's comments to satisfaction survey is empty. Send them anyway?
+
 

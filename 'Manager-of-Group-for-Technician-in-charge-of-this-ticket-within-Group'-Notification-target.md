@@ -21,3 +21,5 @@ I set red boxes around the mandatory fields.
 With this configuration, when a ticket is solved and the requester answers with a negative satisfaction to the survey, if a 'technician in charge of this ticket' belongs to the group then the manager of the group will receive a notification.
 This mechanism doesn't need the group to be assigned to the ticket, but only to have at least one of the technicians assigned to the ticket belonging to the group.
 
+### Positive Survey Results
+Of course these explanations are similar for Positive Survey Result Notifications :smiley: 

@@ -15,7 +15,7 @@ I set red boxes around the mandatory fields.
 * add one (or several) manager(s) to this group (mandatory if you want them to be notified)
 * Add this group to 'Negative Survey Results' notification in the targets:
 
-[[images/arsurveys - negative notification with group andtech.png]]
+[[images/arsurveys - negative notification with group and tech.png]]
 
 In this screen copy, you can see that I've used the same Notification than for alerting Managers: in this case you are going to notify Mangers and Technicians.
 

@@ -15,7 +15,7 @@ I set red boxes around the mandatory fields.
 * add one (or several) manager(s) to this group (mandatory if you want them to be notified)
 * Add this group to 'Negative Survey Results' notification in the targets:
 
-[[images/arsurveys - negative notificationwith group.png]]
+[[images/arsurveys - negative notification with group.png]]
 
 ### Behavior
 With this configuration, when a ticket is solved and the requester answers with a negative satisfaction to the survey, if a 'technician in charge of this ticket' belongs to the group then the manager of the group will receive a notification.

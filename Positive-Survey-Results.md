@@ -1,6 +1,6 @@
 ### 'Positive Survey Results' Notification
 
-During plugin installation a default notification for 'Positive Survey Results' is created, and by default the target is the 'manager of the assigned group' but of course it can be changed, for example, by the assigned technician, or by the 'manager of a group' (this one has a special behavior see: [[Manager of Group Notification Target]]).
+During plugin installation a default notification for 'Positive Survey Results' is created, and by default the target is the 'manager of the assigned group' but of course it can be changed, for example, by the 'Technician in charge of this ticket within Group' (see: [['Technician in charge of this ticket within Group' Notification target]]), or by the 'Manager of Group for Technician in charge of this ticket within Group' (see: [['Manager of Group for Technician in charge of this ticket within Group' Notification target]]).
 
 [[images/arsurveys - positive notification.png]]
 
